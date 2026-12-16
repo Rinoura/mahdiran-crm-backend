@@ -82,3 +82,4 @@ Test suite includes:
 
 - See `docs/decisions.md` for explicit assumptions addressing open PRD decisions (`CRM-DEC-01` to `CRM-DEC-05`).
 - See `docs/erd.dbml` for the relational schema (paste directly into [dbdiagram.io](https://dbdiagram.io)).
+![ERD Diagram](docs/erd.png)
