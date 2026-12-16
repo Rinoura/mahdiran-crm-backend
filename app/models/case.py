@@ -81,10 +81,8 @@ class Case(Base):
         "CaseReferral",
         back_populates="case",
         cascade="all, delete-orphan",
-        order_by="CaseReferral.created_at",
+        order_by="CaseReferral.wait_started_at",
     )
-
-
 class CaseInteraction(Base):
     __tablename__ = "case_interactions"
 
